@@ -1,0 +1,6 @@
+# Reference only — live metadata is written by the tracker into each problem folder.
+id: problem-id
+title: Problem Title
+url: https://leetcode.com/problems/example/
+platform: leetcode
+difficulty: medium

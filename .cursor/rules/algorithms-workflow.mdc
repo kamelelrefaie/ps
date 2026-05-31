@@ -1,0 +1,14 @@
+---
+description: Java algorithms repo — slash commands, ps/problems code, agent runs terminal
+alwaysApply: true
+---
+
+# Algorithms workflow
+
+- **Code:** `ps/problems/<platform>/<difficulty>/<folder>/Solution.java`
+- **User is lazy:** run `ps/ps.ps1` or `mvn` from `ps/` yourself; never ask them to type commands.
+- **Slash commands:** `/ps-day` `/ps-new` `/ps-hint` `/ps-review` `/ps-submit` (see `.cursor/commands/`)
+- **Skill:** `.cursor/skills/algorithm-solving/SKILL.md`
+- **Guide:** `ps/DAILY.md`
+
+GitHub: commit `ps/problems/`, `ps/tracker/`, `ps/README.md`, `ps/docs/` after `/ps-submit`.

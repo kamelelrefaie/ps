@@ -1,0 +1,11 @@
+{
+  "folders": [
+    {
+      "name": "Problem Solving (ps)",
+      "path": "ps"
+    }
+  ],
+  "settings": {
+    "java.configuration.updateBuildConfiguration": "automatic"
+  }
+}

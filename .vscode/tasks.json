@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PS: Today",
+      "type": "shell",
+      "command": "powershell",
+      "args": ["-File", "${workspaceFolder}/ps.ps1", "today"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "shared" }
+    },
+    {
+      "label": "PS: Run tests",
+      "type": "shell",
+      "command": "powershell",
+      "args": ["-File", "${workspaceFolder}/ps.ps1", "test"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "test", "isDefault": true }
+    },
+    {
+      "label": "PS: Done",
+      "type": "shell",
+      "command": "powershell",
+      "args": ["-File", "${workspaceFolder}/ps.ps1", "done"],
+      "options": { "cwd": "${workspaceFolder}" }
+    }
+  ]
+}

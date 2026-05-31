@@ -1,0 +1,23 @@
+[
+  {
+    "id": "lc-two-sum",
+    "title": "Two Sum",
+    "url": "https://leetcode.com/problems/two-sum/",
+    "platform": "LEETCODE",
+    "difficulty": "EASY",
+    "tags": [
+      "array",
+      "hash-table"
+    ],
+    "folderPath": "problems/leetcode/easy/0001-two-sum",
+    "solvedAt": "2026-05-31",
+    "nextReviewAt": "2026-06-01",
+    "reviewCount": 0,
+    "easeFactor": 2.5,
+    "intervalDays": 1,
+    "confidence": 1,
+    "timeComplexity": "O(n)",
+    "spaceComplexity": "O(n)",
+    "notes": "Classic hash map complement pattern."
+  }
+]
