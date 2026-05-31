@@ -19,5 +19,46 @@
     "timeComplexity": "O(n)",
     "spaceComplexity": "O(n)",
     "notes": "Classic hash map complement pattern."
+  },
+  {
+    "id": "cf-597b",
+    "title": "Restaurant",
+    "url": "https://codeforces.com/problemset/problem/597/B",
+    "platform": "CODEFORCES",
+    "difficulty": "MEDIUM",
+    "tags": [],
+    "folderPath": "problems/codeforces/medium/cf-597b",
+    "solvedAt": "2026-05-31",
+    "nextReviewAt": "2026-06-01",
+    "reviewCount": 0,
+    "easeFactor": 2.5,
+    "intervalDays": 1,
+    "confidence": 1,
+    "timeComplexity": "O(n log n)",
+    "spaceComplexity": "O(n)",
+    "notes": "Greedy by earliest finish; FastReader for CF submission.",
+    "mistakes": "First draft used wrong index for last finish; StringTokenizer failed on blank lines — use FastReader."
+  },
+  {
+    "id": "lc-best-time-to-buy-and-sell-stock",
+    "title": "Best Time To Buy And Sell Stock",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "platform": "LEETCODE",
+    "difficulty": "EASY",
+    "tags": [
+      "array",
+      "greedy"
+    ],
+    "folderPath": "problems/leetcode/easy/0121-best-time-to-buy-and-sell-stock",
+    "solvedAt": "2026-05-31",
+    "nextReviewAt": "2026-06-01",
+    "reviewCount": 0,
+    "easeFactor": 2.5,
+    "intervalDays": 1,
+    "confidence": 1,
+    "timeComplexity": "O(n)",
+    "spaceComplexity": "O(1)",
+    "notes": "Single pass with running minimum price.",
+    "mistakes": "Initialized minPrice to 0 instead of MAX_VALUE or first element."
   }
 ]

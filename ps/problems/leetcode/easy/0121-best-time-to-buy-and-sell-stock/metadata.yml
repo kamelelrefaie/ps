@@ -1,0 +1,19 @@
+id: lc-best-time-to-buy-and-sell-stock
+title: Best Time To Buy And Sell Stock
+url: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+platform: leetcode
+difficulty: easy
+tags:
+  - array
+  - greedy
+solvedAt: '2026-05-31'
+timeComplexity: O(n)
+spaceComplexity: O(1)
+lastReviewedAt: null
+nextReviewAt: '2026-06-01'
+reviewCount: 0
+easeFactor: 2.5
+intervalDays: 1
+confidence: 1
+notes: 'Single pass with running minimum price.'
+mistakes: 'Initialized minPrice to 0 instead of MAX_VALUE or first element.'

@@ -1,0 +1,18 @@
+id: cf-597b
+title: Restaurant
+url: https://codeforces.com/problemset/problem/597/B
+platform: codeforces
+difficulty: medium
+tags: [
+  ]
+solvedAt: '2026-05-31'
+timeComplexity: O(n log n)
+spaceComplexity: O(n)
+lastReviewedAt: null
+nextReviewAt: '2026-06-01'
+reviewCount: 0
+easeFactor: 2.5
+intervalDays: 1
+confidence: 1
+notes: 'Greedy by earliest finish; FastReader for CF submission.'
+mistakes: 'First draft used wrong index for last finish; StringTokenizer failed on blank lines — use FastReader.'

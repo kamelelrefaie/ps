@@ -9,12 +9,12 @@
 
 | Metric | Count |
 |--------|------:|
-| **Total solved** | **1** |
-| Easy | 1 |
-| Medium | 0 |
+| **Total solved** | **3** |
+| Easy | 2 |
+| Medium | 1 |
 | Hard | 0 |
-| Solved today | 1 |
-| Solved this week | 1 |
+| Solved today | 3 |
+| Solved this week | 3 |
 | Due for review | 0 |
 
 ## Charts
@@ -30,6 +30,8 @@
 | Date | Problem | Difficulty | Platform | Link |
 |------|---------|------------|----------|------|
 | 2026-05-31 | [Two Sum](problems/leetcode/easy/0001-two-sum) | Easy | LeetCode | [problem](https://leetcode.com/problems/two-sum/) |
+| 2026-05-31 | [Restaurant](problems/codeforces/medium/cf-597b) | Medium | Codeforces | [problem](https://codeforces.com/problemset/problem/597/B) |
+| 2026-05-31 | [Best Time To Buy And Sell Stock](problems/leetcode/easy/0121-best-time-to-buy-and-sell-stock) | Easy | LeetCode | [problem](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) |
 
 ## Review Queue (Due Today)
 

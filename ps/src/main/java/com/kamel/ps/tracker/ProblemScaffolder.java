@@ -25,11 +25,15 @@ public final class ProblemScaffolder {
         Path folder = projectRoot.resolve(record.getFolderPath());
         Files.createDirectories(folder);
 
+        String folderName = folder.getFileName().toString();
+        String pkg = ProblemPackages.fromFolderName(folderName);
+        Map<String, String> codeVars = Map.of("PACKAGE", pkg);
+
         writeIfMissing(folder.resolve("Solution.java"),
-                TemplateRenderer.render(projectRoot, "Solution.java", Map.of()));
+                TemplateRenderer.render(projectRoot, "Solution.java", codeVars));
 
         writeIfMissing(folder.resolve("SolutionTest.java"),
-                TemplateRenderer.render(projectRoot, "SolutionTest.java", Map.of()));
+                TemplateRenderer.render(projectRoot, "SolutionTest.java", codeVars));
 
         LocalDate solved = record.getSolvedAt() != null ? record.getSolvedAt() : LocalDate.now();
         Map<String, String> readmeVars = Map.of(

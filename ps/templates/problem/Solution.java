@@ -1,5 +1,7 @@
+package {{PACKAGE}};
+
 /**
- * Replace class name and implement solution.
+ * TODO: Implement solution and document approach.
  */
 public class Solution {
     // public ReturnType solve(InputType input) {

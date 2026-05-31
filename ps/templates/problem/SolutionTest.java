@@ -1,10 +1,9 @@
+package {{PACKAGE}};
+
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.fail;
 
-/**
- * Filled by /ps-new from problem examples. Until then, tests are expected to fail.
- */
 class SolutionTest {
     private final Solution solution = new Solution();
 

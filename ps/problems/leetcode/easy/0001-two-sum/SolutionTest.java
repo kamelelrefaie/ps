@@ -1,3 +1,5 @@
+package p0001twosum;
+
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertArrayEquals;

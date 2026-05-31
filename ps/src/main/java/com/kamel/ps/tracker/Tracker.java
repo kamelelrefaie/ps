@@ -67,13 +67,14 @@ public final class Tracker {
                 ? UrlParser.parseDifficultyArg(args[2])
                 : Difficulty.UNKNOWN;
         String lcNumber = args.length >= 4 ? args[3] : null;
+        UrlParser.ParsedUrl parsed = UrlParser.parse(args[1]);
         service.add(args[1], difficulty, lcNumber);
 
-        ProblemRecord last = service.getRegistry().getProblems().get(0);
-        System.out.println("Added: " + last.getTitle());
-        System.out.println("  id:     " + last.getId());
-        System.out.println("  folder: " + ProjectRoot.displayPath(service.getProjectRoot(), last.getFolderPath()));
-        System.out.println("  review: next on " + last.getNextReviewAt());
+        ProblemRecord added = service.getRegistry().findById(parsed.id()).orElseThrow();
+        System.out.println("Added: " + added.getTitle());
+        System.out.println("  id:     " + added.getId());
+        System.out.println("  folder: " + ProjectRoot.displayPath(service.getProjectRoot(), added.getFolderPath()));
+        System.out.println("  review: next on " + added.getNextReviewAt());
         return 0;
     }
 
