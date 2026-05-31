@@ -2,7 +2,11 @@
 
 Java algorithms — organized folders, spaced review, portfolio on GitHub.
 
+**Live stats and charts:** [ps/README.md](ps/README.md)
+
 **Start:** type **`/ps-day`** in Cursor chat.
+
+**Push to GitHub:** see [GITHUB.md](GITHUB.md)
 
 | `/ps-day` | `/ps-new` | `/ps-hint` | `/ps-review` | `/ps-submit` |
 |-----------|-----------|------------|--------------|--------------|
